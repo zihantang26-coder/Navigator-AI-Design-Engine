@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 领航员_7.23",
+  "description": "面向设计师的 AI 辅助情绪板，通过结构化参考图与风格芯片，实现从参考到生成的显性化设计路径。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
